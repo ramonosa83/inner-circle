@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Inner Circle — Creating Through Energy</title>
-<style>html,body{margin:0;padding:0;background:#17110b;overflow-x:hidden;}</style>
+<style>html,body{margin:0;padding:0;background:#17110b;}</style>
 </head>
 <body>
 <style>
@@ -23,12 +23,9 @@
   --line-strong: rgba(205,164,94,0.4);
 
   position: relative;
-  overflow-x: hidden;
-  width: 100vw;
-  max-width: 100vw;
+  width: 100%;
   min-height: 100vh;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
+  margin: 0;
   background: var(--bg);
   color: var(--cream);
   font-family: 'Hanken Grotesk', -apple-system, sans-serif;
@@ -40,6 +37,7 @@
 #cte-ic * { box-sizing: border-box; margin: 0; padding: 0; }
 
 /* candlelight glows */
+#cte-ic .glow-layer { position: absolute; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; }
 #cte-ic .glow {
   position: absolute;
   pointer-events: none;
@@ -176,9 +174,11 @@
 </style>
 
 <div id="cte-ic">
-  <div class="glow glow-1"></div>
-  <div class="glow glow-2"></div>
-  <div class="glow glow-3"></div>
+  <div class="glow-layer">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+  </div>
 
   <!-- HERO -->
   <section class="hero">
